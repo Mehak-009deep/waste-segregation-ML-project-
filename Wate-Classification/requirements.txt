@@ -1,0 +1,6 @@
+numpy
+opencv-python
+scikit-learn
+matplotlib
+tensorflow>=2.15      # CNN (step 5)
+ultralytics           # YOLOv8 (steps 6, 8, 9)
