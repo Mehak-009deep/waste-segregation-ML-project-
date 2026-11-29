@@ -1,1 +1,0 @@
-# waste-segregation-ML-project-
